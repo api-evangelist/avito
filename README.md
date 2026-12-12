@@ -124,11 +124,17 @@ Everything profiled for Avito is published on APIs.io rather than in this reposi
 - [Avito Trx Promo API](https://apis.io/apis/avito/avito-trx-promo-api/) — The Trx Promo API from Avito — 3 operation(s) for trx promo.
 - [Avito User API](https://apis.io/apis/avito/avito-user-api/) — # API для получения баланса кошелька пользователя, истории операций и инфорации об авторизованном пользователе Описание API произведено в формате [**Swagger…
 - [Avito XDelivery API](https://apis.io/apis/avito/avito-xdelivery-api/) — The XDelivery API from Avito — 7 operation(s) for xdelivery.
-- [Avito Reference Data API](https://apis.io/apis/avito/avito-reference-data-api/) — The Reference Data API from Avito — 2 operation(s) for reference data.
+- [Avito Reference Data API](https://apis.io/apis/avito/avito-reference-data-api/) — The Reference Data API from Avito, for reference data.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Avito Webhooks](https://apis.io/asyncapis/avito/avito-webhooks/)
 
 #### MCP servers (1)
 
@@ -141,6 +147,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Avito Agentic Access](https://apis.io/agentic-access/avito/avito-agentic-access/)
+
+#### JSON Schema (172)
+
+The data models the API reads and writes.
+
+- [AddAreasRequest](https://apis.io/schemas/avito/avito-add-areas-request/)
+- [addBlacklistRequestBody](https://apis.io/schemas/avito/avito-add-blacklist-request-body/)
+- [AddTariffReply](https://apis.io/schemas/avito/avito-add-tariff-reply/)
+- [AddTariffRequestV2](https://apis.io/schemas/avito/avito-add-tariff-request-v2/)
+- [AddTaskReply](https://apis.io/schemas/avito/avito-add-task-reply/)
+- [AddTerminalsReply](https://apis.io/schemas/avito/avito-add-terminals-reply/)
+- [AddTerminalsRequest](https://apis.io/schemas/avito/avito-add-terminals-request/)
+- [amountKopecks](https://apis.io/schemas/avito/avito-amount-kopecks/)
+- [AnalyticsRequest](https://apis.io/schemas/avito/avito-analytics-request/)
+- [AnnouncementsCreateRequest3PL](https://apis.io/schemas/avito/avito-announcements-create-request3-pl/)
+- [requestBody](https://apis.io/schemas/avito/avito-apply-req/)
+- [okResponse](https://apis.io/schemas/avito/avito-apply-response/)
+- [AutoBid](https://apis.io/schemas/avito/avito-auto-bid/)
+- [Balance](https://apis.io/schemas/avito/avito-balance/)
+- [BaseParams](https://apis.io/schemas/avito/avito-base-params/)
+- [Budget](https://apis.io/schemas/avito/avito-budget/)
+- [CallById](https://apis.io/schemas/avito/avito-call-by-id/)
+- [CallV2](https://apis.io/schemas/avito/avito-call-v2/)
+- [CallsByTime](https://apis.io/schemas/avito/avito-calls-by-time/)
+- [Campaign](https://apis.io/schemas/avito/avito-campaign/)
+- [okResponse](https://apis.io/schemas/avito/avito-cancel-response/)
+- [ChangeParcelRequest](https://apis.io/schemas/avito/avito-change-parcel-request/)
+- [ChangeParcelResultRequest](https://apis.io/schemas/avito/avito-change-parcel-result-request/)
+- [ChangeParcelsRequest](https://apis.io/schemas/avito/avito-change-parcels-request/)
+- [Chat](https://apis.io/schemas/avito/avito-chat/)
+- …and 147 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Avito Context](https://apis.io/jsonld/avito/avito-context/)
 
 #### Collections (51)
 
@@ -173,7 +216,7 @@ Postman and Open Collection request collections.
 - [Иерархия Аккаунтов Access LinkItemsV1 API](https://apis.io/collections/avito/open-avito-linkitemsv1-api/)
 - …and 26 more published on APIs.io
 
-#### Overlays (25)
+#### Overlays (27)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
@@ -181,6 +224,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Avito Ads Overlay](https://apis.io/overlays/avito/avito-ads-overlay/)
 - [Avito Auction Overlay](https://apis.io/overlays/avito/avito-auction-overlay/)
 - [Avito Auth Overlay](https://apis.io/overlays/avito/avito-auth-overlay/)
+- [Avito Autoload Api Certification Overlay](https://apis.io/overlays/avito/avito-autoload-api-certification-overlay/)
 - [Avito Autoload Overlay](https://apis.io/overlays/avito/avito-autoload-overlay/)
 - [Avito Autostrategy Overlay](https://apis.io/overlays/avito/avito-autostrategy-overlay/)
 - [Avito Autoteka Overlay](https://apis.io/overlays/avito/avito-autoteka-overlay/)
@@ -189,6 +233,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Avito Cpxpromo Overlay](https://apis.io/overlays/avito/avito-cpxpromo-overlay/)
 - [Avito Delivery Sandbox Overlay](https://apis.io/overlays/avito/avito-delivery-sandbox-overlay/)
 - [Avito Item Overlay](https://apis.io/overlays/avito/avito-item-overlay/)
+- [Avito Job Api Certification Overlay](https://apis.io/overlays/avito/avito-job-api-certification-overlay/)
 - [Avito Job Overlay](https://apis.io/overlays/avito/avito-job-overlay/)
 - [Avito Messenger Overlay](https://apis.io/overlays/avito/avito-messenger-overlay/)
 - [Avito Order Management Overlay](https://apis.io/overlays/avito/avito-order-management-overlay/)
@@ -200,8 +245,13 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Avito Stock Management Overlay](https://apis.io/overlays/avito/avito-stock-management-overlay/)
 - [Avito Str Overlay](https://apis.io/overlays/avito/avito-str-overlay/)
 - [Avito Tariff Overlay](https://apis.io/overlays/avito/avito-tariff-overlay/)
-- [Avito Trxpromo Overlay](https://apis.io/overlays/avito/avito-trxpromo-overlay/)
-- [Avito User Overlay](https://apis.io/overlays/avito/avito-user-overlay/)
+- …and 2 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Avito API Rules](https://apis.io/rules/avito/avito-rules/)
 
 #### Security (2)
 
@@ -226,7 +276,7 @@ Published request limits.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](http://www.avito.ru)
+- [Website](https://www.avito.ru)
 - [Documentation](https://developers.avito.ru/api-catalog)
 - [Getting started](https://developers.avito.ru/about-api)
 - [API reference](https://developers.avito.ru/api-catalog)
@@ -240,18 +290,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 48.0 |
-| Contract governance | 16.4 |
-| Operational transparency | 31.6 |
+| Contract quality | 48.5 |
+| Contract governance | 30.0 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 34.2 |
+| Access clarity | 27.7 |
 
-**Agent readiness 39.8** — agent-ready (gated down from agent-native)
+**Agent readiness 38.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -262,9 +312,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -276,8 +326,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/avito/](https://apis.io/providers/avito/).
 
